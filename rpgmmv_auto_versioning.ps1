@@ -210,7 +210,6 @@ $Action = {
     $Time = $Event.TimeGenerated
     $EditorStateAtStart = Get-EditorProcessState
 
-    # FIXED: Comprehensive check to completely ignore anything inside or related to the .git directory
     if ($Path -split '\\' -contains '.git' -or
         $Path -ieq $LogFile -or
         $Path -ieq $ConfigFile -or
